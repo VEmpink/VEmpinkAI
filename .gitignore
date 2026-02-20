@@ -1,0 +1,15 @@
+/build
+/app/build
+*.apk
+*.aab
+*.dex
+local.properties
+*.keystore
+*.jks
+/.idea
+*.iml
+.DS_Store
+.gradle
+gradle/wrapper/gradle-wrapper.jar
+google-services.json
+/app/google-services.json
